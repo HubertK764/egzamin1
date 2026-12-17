@@ -1,0 +1,1 @@
+1 pobrać: npm install react-select
