@@ -12,6 +12,9 @@ function App() {
           <option value="3">Sensacyjny</option>
           <option value="4">Horror</option>
         </select>
+          <br />
+      <button type="submit">Dodaj</button>
+
       
     </form>
   );
